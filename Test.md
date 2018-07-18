@@ -1,4 +1,4 @@
-![Picture](https://imgur.com/a/DgGk8ZB)
+![Picture](https://i.imgur.com/XM3xShn.png)
 
 # _Welcome_ to the **dark side**.
 ## H2O
